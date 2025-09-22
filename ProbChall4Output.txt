@@ -1,0 +1,15 @@
+Enter score 1: 90
+Enter score 2: 95
+Enter score 3: 87
+
+Average = 90.7, Letter Grade = A
+Enter score 1: 68
+Enter score 2: 90
+Enter score 3: 79
+
+Average = 79.0, Letter Grade = C
+Enter score 1: 60
+Enter score 2: 70
+Enter score 3: 93
+
+Average = 74.3, Letter Grade = C

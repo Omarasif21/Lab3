@@ -1,0 +1,15 @@
+Enter n1: 3
+Enter n2: 1
+Enter n3: 2
+
+Increasing order: 1, 2, 3
+Enter n1: 10
+Enter n2: 9
+Enter n3: 2
+
+Increasing order: 2, 9, 10
+Enter n1: 1
+Enter n2: 40
+Enter n3: 100
+
+Increasing order: 1, 40, 100
